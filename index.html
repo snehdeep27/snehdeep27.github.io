@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snehdeep Singh, Senior Software Engineer</title>
+<meta name="description" content="Snehdeep Singh is a Senior Software Engineer who builds LLM products end to end: pipelines, evaluation, agents, interfaces and cloud infrastructure.">
+<meta name="author" content="Snehdeep Singh">
+<meta name="theme-color" content="#060607">
+
+<!-- Link previews. These need the full live address. -->
+<link rel="canonical" href="https://snehdeep27.github.io/">
+<meta property="og:url" content="https://snehdeep27.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Snehdeep Singh, Senior Software Engineer">
+<meta property="og:description" content="I build LLM products end to end: the pipeline, the evaluation behind it, the interface and the cloud it runs on.">
+<meta property="og:image" content="https://snehdeep27.github.io/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Snehdeep Singh",
+  "jobTitle": "Senior Software Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Delhi NCR", "addressCountry": "IN" },
+  "email": "mailto:singhsnehdeep99@gmail.com",
+  "sameAs": ["https://www.linkedin.com/in/snehdeep-singh"],
+  "knowsAbout": ["Large Language Models", "AI agents", "Retrieval-Augmented Generation", "LLM evaluation", "Python", "TypeScript", "Azure", "AWS"]
+}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="mark" href="#top">Snehdeep Singh</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <span class="progress" aria-hidden="true"></span>
+</header>
+
+<main id="main">
+
+<!-- ───────── Hero ───────── -->
+<section class="hero" id="hero">
+  <div class="portrait" id="portrait">
+    <picture>
+      <source srcset="assets/portrait.webp" type="image/webp">
+      <img src="assets/portrait.jpg" width="1200" height="1200" alt="Portrait of Snehdeep Singh" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="intro">
+    <h1>Snehdeep Singh</h1>
+    <p class="role">Senior Software Engineer, AI engineering</p>
+    <p class="lead">If it runs on code, electricity or petrol, I want to know how it works. I build software for a living, lately the AI kind. Off the clock it's fitness, cars and hip hop, so I have strong opinions on form, torque and flow.</p>
+    <p class="actions">
+      <a class="btn solid" href="#work">See my work</a>
+      <a class="btn" href="mailto:singhsnehdeep99@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/snehdeep-singh" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<!-- ───────── Work: each project opens when its row is clicked ───────── -->
+<section class="work" id="work">
+  <div class="top"><h2 class="wrap">Work</h2></div>
+
+  <details class="item" id="risk">
+    <summary><span class="wrap row"><h3>AI Risk Review</h3><span class="line">Finds and scores risk in construction contracts</span><i class="plus" aria-hidden="true"></i></span></summary>
+    <div class="panel stone"><div class="wrap">
+      <div class="head">
+        <div>
+          <p class="lead">I lead engineering on this LLM product for AIA Contract Documents, and have been its top contributor from MVP to public beta.</p>
+          <p class="stack">Python, FastAPI, Azure AI Foundry, Angular</p>
+        </div>
+        <dl class="figures">
+        <div><dt>less risk-detection error on one contract type, with the same model</dt><dd>75%</dd></div>
+        <div><dt>pull requests merged, and 50+ reviewed for teammates</dt><dd>140</dd></div>
+        <div><dt>standard contract types covered, up from one</dt><dd>6</dd></div>
+      </dl>
+      </div>
+      <div class="demo" id="demo" data-stage="4">
+      <div class="steps" role="group" aria-label="Pipeline stage">
+        <button type="button" id="step-1" data-step="1"><b>Inspect</b><span>Split the document into provisions</span></button>
+        <button type="button" id="step-2" data-step="2"><b>Match</b><span>Link each one to a risk concept</span></button>
+        <button type="button" id="step-3" data-step="3"><b>Analyze</b><span>An agent explains the risk</span></button>
+        <button type="button" id="step-4" data-step="4"><b>Approve</b><span>A person makes the decision</span></button>
+      </div>
+      <div class="sheet" id="sheet" aria-live="polite"></div>
+      <p class="note">A simplified illustration with clauses made up for this page. It isn't the real product or its output. Try accepting or dismissing a finding.</p>
+    </div>
+      <ul class="points">
+      <li><b>Pipeline.</b> Three LLM stages, for document inspection, semantic matching and a risk-analysis agent, with a human approval gate.</li>
+      <li><b>Evaluation.</b> Built much of the platform: versioned ground truth, repeatable runs, side-by-side review, and a workspace where attorneys answer open questions.</li>
+      <li><b>Tuning.</b> Worked on the risk taxonomy, agent tools and segmentation, measured by F1 against attorney-reviewed ground truth.</li>
+      <li><b>Manuscript contracts.</b> Extended the engine beyond standard forms to unstructured Word and PDF contracts.</li>
+      <li><b>Interface.</b> Version comparison beside a redline, and a PDF viewer that links each finding to its clause.</li>
+      <li><b>Platform.</b> Identity, product analytics, email and model deployments, plus Claude Code skills that automate engine tuning and release promotion.</li>
+    </ul>
+      <button type="button" class="close">Close</button>
+    </div></div>
+  </details>
+
+  <details class="item" id="catina">
+    <summary><span class="wrap row"><h3>Catina AI Assistant</h3><span class="line">Answers and acts inside a contract authoring platform</span><i class="plus" aria-hidden="true"></i></span></summary>
+    <div class="panel catina"><div class="wrap">
+      <div class="split">
+        <div>
+          <p class="lead">I built the assistant from first commit to release across four document editors, then architected and built v2 as a containerized .NET agent service. The new version cut the system prompt by 95%.</p>
+          <p class="stack">Angular, TypeScript, .NET, Azure AI Foundry, PostgreSQL, MCP</p>
+        </div>
+        <figure class="tokens" id="tokens" data-v="2">
+        <div class="toggle" role="group" aria-label="Assistant version">
+          <button type="button" id="ver-1" data-ver="1"><b>37,000</b> tokens in v1</button>
+          <button type="button" id="ver-2" data-ver="2"><b>1,900</b> tokens in v2</button>
+        </div>
+        <div class="cells" id="cells" role="img" aria-label="370 squares for the 37,000-token prompt in v1, of which 19 remain for the 1,900-token prompt in v2"></div>
+        <figcaption>Each square is 100 tokens of system prompt.</figcaption>
+      </figure>
+      </div>
+      <ul class="points">
+      <li><b>Cited answers.</b> Vector stores over 1,280+ files of contract content, templates and help articles.</li>
+      <li><b>Client-side tools.</b> The agent calls live product services through the user's own session, with argument validation, timeouts and call limits.</li>
+      <li><b>Conversation store.</b> Sessions and history in PostgreSQL, scoped by user and environment.</li>
+      <li><b>Traceability.</b> Every retrieved chunk is stored with its query, score and citation.</li>
+      <li><b>Streaming.</b> Custom server-sent events behind a structured request contract, with live tool status in the chat.</li>
+      <li><b>Testing.</b> A 105-prompt evaluation bank for grounding, citations and prompt injection, and 179 automated tests.</li>
+    </ul>
+      <button type="button" class="close">Close</button>
+    </div></div>
+  </details>
+
+  <details class="item" id="projects">
+    <summary><span class="wrap row"><h3>Earlier projects</h3><span class="line">Six products, from food ordering to parole case management</span><i class="plus" aria-hidden="true"></i></span></summary>
+    <div class="panel plain"><div class="wrap">
+      <ul class="index">
+      <li><h4>QuickLearn</h4><p>Learning management system with visual roadmaps, analytics and custom assessments.</p><span>2025</span></li>
+      <li><h4>QuickTest</h4><p>Bug tracking with real-time WebSocket collaboration and Git integration.</p><span>2024</span></li>
+      <li><h4>iAccess Analytics</h4><p>Next.js feedback and ratings platform serving three user roles.</p><span>2023</span></li>
+      <li><h4>DinDin</h4><p>Food ordering for web and mobile, built with React and React Native.</p><span>2023</span></li>
+      <li><h4>ReEntry</h4><p>Secure case management for a US parole and reentry program.</p><span>2022</span></li>
+      <li><h4>Cars24 Refurb</h4><p>Inspection and real-time monitoring for used-car refurbishment.</p><span>2022</span></li>
+    </ul>
+    </div></div>
+  </details>
+</section>
+
+<!-- ───────── Experience ───────── -->
+<section class="band stone" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when">Feb 2026 – Present</p>
+        <div class="what"><h3>Senior Software Engineer</h3><p>AIA Contract Documents, via Algoworks<br>Noida, India</p></div>
+        <div class="did">
+          <p>Acting team lead for 6+ engineers on AI Risk Review and the Catina AI Assistant. Beyond those two products:</p>
+          <ul>
+            <li>Moved the e-commerce platform and its microservices from trunk-based development to GitFlow, and updated CI/CD through production in Azure DevOps and GitHub Actions.</li>
+            <li>Built shared pipeline templates and extended Terraform for model deployments, feature flags and secrets.</li>
+            <li>Improved payments and performance on the Next.js store, and enhanced the Procore integration.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Feb 2024 – Jan 2026</p>
+        <div class="what"><h3>Senior Software Engineer</h3><p>Trajector<br>Gurugram, India</p></div>
+        <div class="did">
+          <p>Joined as a contractor and became full-time in February 2025.</p>
+          <ul>
+            <li>Architected features for Atomic Forms, the application used to submit disability claims for US veterans.</li>
+            <li>Built a workflow engine and multi-provider sign-in for Atomic Forms V2, moving it from a monolith to event-driven microservices on AWS.</li>
+            <li>Mentored engineers on system design, and placed 2nd in the company-wide hackathon.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Apr 2022 – Jan 2024</p>
+        <div class="what"><h3>Software Engineer, Web</h3><p>KiwiTech<br>Noida, India</p></div>
+        <div class="did">
+          <ul>
+            <li>Led React and TypeScript development for US startups, and built async REST APIs with FastAPI.</li>
+            <li>Developed DSider, an AI-powered simulation tool that predicts the viability of power plant and EV charging projects.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Jan 2021 – Mar 2022</p>
+        <div class="what"><h3>Program Analyst</h3><p>Cognizant<br>Bengaluru, India</p></div>
+        <div class="did">
+          <ul><li>Built e-commerce and CRM features on Shopify and Salesforce, including a Philips healthcare store.</li></ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────── Skills ───────── -->
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div class="wide"><dt>AI and LLM engineering</dt><dd>AI agents, tool calling, RAG, vector stores, LLM evaluation, prompt and context engineering, Model Context Protocol (MCP), Azure AI Foundry, Azure OpenAI, OpenAI Responses API, Claude Code</dd></div>
+      <div><dt>Languages and testing</dt><dd>Python, TypeScript, JavaScript, SQL, C#, Jest, pytest</dd></div>
+      <div><dt>Frontend</dt><dd>Angular, React, Next.js, Redux Toolkit, Tailwind CSS</dd></div>
+      <div><dt>Backend and data</dt><dd>FastAPI, Node.js, Express.js, NestJS, Django, .NET, SQLAlchemy, Pydantic, GraphQL, SSE, PostgreSQL, Azure SQL, MongoDB, Redis</dd></div>
+      <div><dt>Cloud and DevOps</dt><dd>Azure, AWS, Terraform, Docker, Azure DevOps Pipelines, GitHub Actions, GitFlow</dd></div>
+      <div><dt>Identity and security</dt><dd>FusionAuth, Azure AD B2C, OAuth 2.0, OpenID Connect, PKCE, SAML, JWT, Content Security Policy</dd></div>
+      <div><dt>Analytics and integrations</dt><dd>Amplitude, Google Tag Manager, Datadog, Application Insights, HubSpot, Stripe, BigCommerce, Contentful, Procore, Shopify, Salesforce</dd></div>
+    </dl>
+    <h2 class="second">Education</h2>
+    <ul class="schools">
+      <li><h3>Credit-Linked Program in Data Science</h3><p>Indian Institute of Technology (IIT) Guwahati, 2025</p></li>
+      <li><h3>B.Tech, Computer Science and Engineering</h3><p>SRM Institute of Science and Technology, Chennai, 2017 – 2021</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- ───────── Contact ───────── -->
+<footer class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="mail" id="mail" href="mailto:singhsnehdeep99@gmail.com">singhsnehdeep99@gmail.com</a>
+    <p class="actions">
+      <button class="btn solid" type="button" id="copy">Copy email</button>
+      <a class="btn" href="https://www.linkedin.com/in/snehdeep-singh" target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+    <div class="end"><p>Snehdeep Singh, Delhi NCR, India</p><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script src="portrait-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
